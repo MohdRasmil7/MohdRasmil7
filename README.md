@@ -72,24 +72,7 @@
 
 ---
 
-### GitHub Statistics
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=MohdRasmil7&show_icons=true&theme=tokyonight&hide_border=true"
-    height="165"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohdRasmil7&layout=compact&theme=tokyonight&hide_border=true"
-    height="165"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=MohdRasmil7&theme=tokyonight&hide_border=true"
-  />
-</p>
 
 <p align="center">
   <i>Building, learning, and exploring the possibilities of AI.</i>
