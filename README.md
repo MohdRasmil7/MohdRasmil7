@@ -1,30 +1,96 @@
+
 <h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Courier+Prime&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Welcome,+Explorer+🔍;+I'm+Muhammed+Rasmil!;&color=#f00cec" />
+  Hi, I'm Muhammed Rasmil 👋
 </h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mohdrasmil7&label=Profile%20views&color=0e75b6&style=flat" alt="mohdrasmil7" /> </p>
-<h3 align="center">AI/ML Engineer 🧑‍💻</h3>
+<h3 align="center">
+  AI Engineer | Generative AI | LLM Applications | Backend Engineering
+</h3>
 
-<p align="center">I’m a passionate AI/ML Engineer specializing in Machine Learning, AI, and advanced techniques like Retrieval-Augmented Generation (RAG) and Large Language Models (LLMs). My expertise spans data analysis, model development, and deployment, enabling me to deliver innovative solutions and drive impactful results in every project.</p>
+<p align="center">
+  I build AI-powered applications that connect LLMs with real-world
+  business workflows. My interests include agentic systems, RAG,
+  document intelligence, AI automation, and backend engineering.
+</p>
 
+<p align="center">
+  <a href="mailto:muhammedrasmilch@gmail.com">
+    Email
+  </a>
+  •
+  <a href="https://www.linkedin.com/in/muhammed-rasmil-ch-182142229/">
+    LinkedIn
+  </a>
+  •
+  <a href="https://github.com/MohdRasmil7">
+    GitHub
+  </a>
+</p>
 
-<p align="center">📫 How to reach me <a href="mailto:connectrasmil@gmail.com">connectrasmil@gmail.com</a></p>
+---
 
+### About Me
 
- 
-<h3 align="center">Languages-Frameworks-Tools</h2>
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=python,django,fastapi,flask,anaconda,scikitlearn,tensorflow" /><br>
-    <img src="https://skillicons.dev/icons?i=react,nextjs,github,git,docker,azure" /><br>
-    
-</div>
+- 🤖 Building LLM-powered applications and AI workflows.
+- 🧠 Exploring agentic systems, tool calling, MCP, and RAG architectures.
+- 📄 Interested in document intelligence and enterprise AI applications.
+- ⚙️ Building backend services and integrating AI with existing systems.
+- 🔍 Continuously learning about AI engineering, system design, and production AI.
 
+### Tech Stack
 
-<div style="display: flex; justify-content: center; align-items: center; height: 100vh;">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/MohdRasmil7/MohdRasmil7/blob/main/github-user-contribution-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/MohdRasmil7/MohdRasmil7/blob/main/github-user-contribution-light.svg">
-    <img src="https://github.com/MohdRasmil7/MohdRasmil7/blob/main/github-user-contribution-light.svg" alt="GitHub User Contribution" style="display: block; margin: 0 auto;">
-  </picture>
-</div>
+**Languages & Backend**
 
+<p>
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,flask,postgres,mysql" />
+</p>
+
+**Generative AI & Machine Learning**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn" />
+</p>
+
+- LLM Applications
+- Retrieval-Augmented Generation (RAG)
+- LangChain & LangGraph
+- Embeddings & Vector Search
+- Agentic Workflows & Tool Calling
+- Text-to-SQL
+
+**Tools & Infrastructure**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,azure,aws,git,github,linux" />
+</p>
+
+**Frontend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,javascript,typescript" />
+</p>
+
+---
+
+### GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=MohdRasmil7&show_icons=true&theme=tokyonight&hide_border=true"
+    height="165"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohdRasmil7&layout=compact&theme=tokyonight&hide_border=true"
+    height="165"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=MohdRasmil7&theme=tokyonight&hide_border=true"
+  />
+</p>
+
+<p align="center">
+  <i>Building, learning, and exploring the possibilities of AI.</i>
+</p>
