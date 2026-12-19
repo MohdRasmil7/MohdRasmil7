@@ -1,6 +1,6 @@
 
 <h1 align="center">
-  Hi, I'm Muhammed Rasmil 👋
+  Hi, I'm Muhammed Rasmil 
 </h1>
 
 <h3 align="center">
