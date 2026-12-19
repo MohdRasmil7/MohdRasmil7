@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:muhammedrasmilch@gmail.com">
+  <a href="mailto:connectrasmil@gmail.com">
     Email
   </a>
   •
